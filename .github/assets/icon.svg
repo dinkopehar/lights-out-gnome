@@ -1,9 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <path fill="#cfe3fb" d="M28 0H64V128H28A28 28 0 0 1 0 100V28A28 28 0 0 1 28 0Z"/>
-  <path fill="#2b2b30" d="M64 0H100A28 28 0 0 1 128 28V100A28 28 0 0 1 100 128H64Z"/>
-  <path fill="#e5a03b" d="M64 38A26 26 0 0 0 64 90Z"/>
-  <g stroke="#e5a03b" stroke-width="8" stroke-linecap="round">
-    <path d="M26 64H18M37.1 37.1L31.5 31.5M37.1 90.9L31.5 96.5"/>
-  </g>
-  <path fill="#f1f1f4" d="M64 38A26 26 0 0 1 64 90Q82 64 64 38Z"/>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#ffe4a3"/>
+      <stop offset="1" stop-color="#ff9762"/>
+    </linearGradient>
+    <linearGradient id="night" x2="0" y2="1">
+      <stop stop-color="#5351a5"/>
+      <stop offset="1" stop-color="#22234f"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="32" fill="url(#sky)"/>
+  <circle cx="41" cy="41" r="16" fill="#fffbea"/>
+  <path stroke="#fffbea" stroke-width="6" stroke-linecap="round"
+        d="M41 12v5M41 65v5M12 41h5M65 41h5M20.5 20.5l3.5 3.5M58 58l3.5 3.5M20.5 61.5L24 58M58 24l3.5-3.5"/>
+  <path fill="url(#night)" d="M0 96C92 96 66 32 128 32V96A32 32 0 0 1 96 128H32A32 32 0 0 1 0 96Z"/>
+  <path fill="#e2eaff" d="M83 62A25 25 0 1 0 111 90A21 21 0 0 1 83 62Z"/>
+  <path fill="#fffbea" d="M102 54Q103 64 113 65Q103 66 102 76Q101 66 91 65Q101 64 102 54Z"/>
+  <circle cx="119" cy="49" r="3" fill="#fffbea"/>
+  <circle cx="44" cy="106" r="3" fill="#fffbea"/>
 </svg>

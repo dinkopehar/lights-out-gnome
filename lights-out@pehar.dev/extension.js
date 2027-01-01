@@ -121,12 +121,9 @@ export default class LightsOut extends Extension {
     }
 
     _refreshIndicator() {
-        const icons = {
-            light: 'weather-clear-symbolic',
-            dark: 'weather-clear-night-symbolic',
-            auto: this._daytime ? 'daytime-sunrise-symbolic' : 'daytime-sunset-symbolic',
-        };
-        this._icon.icon_name = icons[this._mode];
+        const name = this._mode === 'auto' ? (this._daytime ? 'day' : 'night') : this._mode;
+        const file = this.dir.resolve_relative_path(`icons/${name}-symbolic.svg`);
+        this._icon.gicon = new Gio.FileIcon({file});
         for (const [mode, item] of this._items)
             item.setOrnament(mode === this._mode ? PopupMenu.Ornament.DOT : PopupMenu.Ornament.NONE);
     }
