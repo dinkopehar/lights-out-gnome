@@ -19,8 +19,10 @@
 </p>
 
 <p align="center">
-  <img src=".github/assets/light.png" width="49%" alt="Light picked in the top bar menu, with the Files app and wallpaper in the light style">
-  <img src=".github/assets/dark.png" width="49%" alt="Dark picked in the top bar menu, with the Files app and wallpaper in the dark style">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset=".github/assets/light.png">
+    <img src=".github/assets/demo.webp" alt="Choosing Dark and then Light in the top bar changes the Files window, wallpaper and panel icon">
+  </picture>
 </p>
 
 ## Features
