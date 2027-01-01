@@ -1,0 +1,8 @@
+{
+  "uuid": "lights-out@pehar.dev",
+  "name": "Lights Out",
+  "description": "Switch between light and dark style from the top bar, or automatically at the hours you set.",
+  "url": "https://github.com/dinkopehar/lights-out-gnome",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "session-modes": ["user", "unlock-dialog"]
+}
